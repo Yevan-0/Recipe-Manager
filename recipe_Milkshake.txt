@@ -1,0 +1,9 @@
+RECIPE :Milkshake
+===================================
+Category :BEVERAGE
+Time :00:08
+INGREDIENTS:
+-milk: 400.0 ml
+-sugar: 3.0 tbsp
+-vanilla: 1.0 tbsp
+===================================

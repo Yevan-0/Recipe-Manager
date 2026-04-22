@@ -1,0 +1,10 @@
+RECIPE :Pasta
+===================================
+Category :LUNCH
+Time :00:30
+INGREDIENTS:
+-pasta: 200.0 g
+-water: 1.0 l
+-salt: 1.0 tbsp
+-oil: 2.0 tbsp
+===================================

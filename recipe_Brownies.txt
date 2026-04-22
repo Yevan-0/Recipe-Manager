@@ -1,0 +1,11 @@
+RECIPE :Brownies
+===================================
+Category :DESSERT
+Time :01:00
+INGREDIENTS:
+-flour: 150.0 g
+-cocoa: 50.0 g
+-sugar: 200.0 g
+-butter: 100.0 g
+-eggs: 2.0 piece
+===================================

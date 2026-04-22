@@ -1,0 +1,200 @@
+======RECIPE======
+ID: RCP001
+NAME: Cake
+CATEGORY: DESSERT
+TIME: 02:39
+TAGS: baked,sweet,dessert
+INGREDIENTS: flour,300.0,g|sugar,1.0,kg|milk,300.0,ml|eggs,8.0,piece
+========END=======
+======RECIPE======
+ID: RCP002
+NAME: Scrambled Eggs
+CATEGORY: BREAKFAST
+TIME: 00:10
+TAGS: protein,easy,quick
+INGREDIENTS: eggs,3.0,piece|butter,10.0,g|salt,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP003
+NAME: Pasta
+CATEGORY: LUNCH
+TIME: 00:30
+TAGS: easy,italian,filling
+INGREDIENTS: pasta,200.0,g|water,1.0,l|salt,1.0,tbsp|oil,2.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP004
+NAME: Lemon Water
+CATEGORY: BEVERAGE
+TIME: 00:08
+TAGS: quick,refreshing,healthy
+INGREDIENTS: water,500.0,ml|lemon,1.0,piece|sugar,2.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP005
+NAME: Steak
+CATEGORY: DINNER
+TIME: 03:00
+TAGS: protein,hearty,grilled
+INGREDIENTS: beef,1.0,kg|oil,300.0,ml|onions,3.0,piece|salt,1.0,tbsp|pepper,2.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP006
+NAME: Tomato Soup
+CATEGORY: LUNCH
+TIME: 00:30
+TAGS: easy,warm,healthy
+INGREDIENTS: tomato,4.0,piece|water,2.0,cup|onion,1.0,piece|salt,1.0,tbsp|pepper,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP007
+NAME: Banana Smoothie
+CATEGORY: BEVERAGE
+TIME: 00:08
+TAGS: sweet,quick,healthy
+INGREDIENTS: banana,2.0,piece|milk,300.0,ml|sugar,2.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP008
+NAME: Boiled Eggs
+CATEGORY: SNACK
+TIME: 00:15
+TAGS: protein,easy,quick
+INGREDIENTS: eggs,3.0,piece|water,1.0,l|salt,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP009
+NAME: Fried Rice
+CATEGORY: DINNER
+TIME: 00:25
+TAGS: filling,asian,quick
+INGREDIENTS: rice,300.0,g|eggs,2.0,piece|oil,2.0,tbsp|salt,1.0,tbsp|pepper,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP010
+NAME: Pancakes
+CATEGORY: BREAKFAST
+TIME: 00:20
+TAGS: easy,sweet,fluffy
+INGREDIENTS: flour,200.0,g|eggs,2.0,piece|milk,200.0,ml|butter,20.0,g|sugar,2.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP011
+NAME: Greek Salad
+CATEGORY: LUNCH
+TIME: 00:15
+TAGS: quick,fresh,healthy
+INGREDIENTS: tomato,3.0,piece|cucumber,1.0,piece|onion,1.0,piece|oil,2.0,tbsp|salt,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP012
+NAME: Chocolate Cake
+CATEGORY: DESSERT
+TIME: 01:30
+TAGS: chocolate,sweet,baked
+INGREDIENTS: flour,300.0,g|sugar,200.0,g|cocoa,50.0,g|eggs,3.0,piece|butter,100.0,g
+========END=======
+======RECIPE======
+ID: RCP013
+NAME: Orange Juice
+CATEGORY: BEVERAGE
+TIME: 00:08
+TAGS: quick,fresh,healthy
+INGREDIENTS: oranges,4.0,piece|water,200.0,ml|sugar,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP014
+NAME: Chicken Soup
+CATEGORY: DINNER
+TIME: 01:30
+TAGS: warm,hearty,healthy
+INGREDIENTS: chicken,500.0,g|water,1.0,l|onion,1.0,piece|salt,1.0,tbsp|pepper,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP015
+NAME: Butter Toast
+CATEGORY: BREAKFAST
+TIME: 00:08
+TAGS: easy,quick,simple
+INGREDIENTS: bread,2.0,piece|butter,20.0,g|salt,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP016
+NAME: Caesar Salad
+CATEGORY: LUNCH
+TIME: 00:20
+TAGS: protein,fresh,healthy
+INGREDIENTS: lettuce,200.0,g|chicken,200.0,g|oil,2.0,tbsp|salt,1.0,tbsp|pepper,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP017
+NAME: Apple Pie
+CATEGORY: DESSERT
+TIME: 02:00
+TAGS: baked,sweet,fruity
+INGREDIENTS: flour,300.0,g|apple,4.0,piece|sugar,150.0,g|butter,100.0,g|eggs,2.0,piece
+========END=======
+======RECIPE======
+ID: RCP018
+NAME: Milkshake
+CATEGORY: BEVERAGE
+TIME: 00:08
+TAGS: cold,sweet,quick
+INGREDIENTS: milk,400.0,ml|sugar,3.0,tbsp|vanilla,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP019
+NAME: Beef Stew
+CATEGORY: DINNER
+TIME: 02:30
+TAGS: warm,filling,hearty
+INGREDIENTS: beef,500.0,g|potato,3.0,piece|onion,2.0,piece|salt,1.0,tbsp|water,500.0,ml
+========END=======
+======RECIPE======
+ID: RCP020
+NAME: French Toast
+CATEGORY: BREAKFAST
+TIME: 00:15
+TAGS: easy,sweet,quick
+INGREDIENTS: bread,3.0,piece|eggs,2.0,piece|milk,100.0,ml|butter,20.0,g|sugar,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP021
+NAME: Veggie Wrap
+CATEGORY: LUNCH
+TIME: 00:15
+TAGS: quick,fresh,healthy
+INGREDIENTS: tortilla,2.0,piece|lettuce,100.0,g|tomato,2.0,piece|onion,1.0,piece|oil,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP022
+NAME: Brownies
+CATEGORY: DESSERT
+TIME: 01:00
+TAGS: chocolate,sweet,baked
+INGREDIENTS: flour,150.0,g|cocoa,50.0,g|sugar,200.0,g|butter,100.0,g|eggs,2.0,piece
+========END=======
+======RECIPE======
+ID: RCP023
+NAME: Green Tea
+CATEGORY: BEVERAGE
+TIME: 00:08
+TAGS: quick,warm,healthy
+INGREDIENTS: water,400.0,ml|tea,2.0,tbsp|sugar,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP024
+NAME: Grilled Salmon
+CATEGORY: DINNER
+TIME: 00:45
+TAGS: protein,grilled,healthy
+INGREDIENTS: salmon,500.0,g|oil,2.0,tbsp|lemon,1.0,piece|salt,1.0,tbsp|pepper,1.0,tbsp
+========END=======
+======RECIPE======
+ID: RCP025
+NAME: Oatmeal
+CATEGORY: BREAKFAST
+TIME: 00:10
+TAGS: quick,filling,healthy
+INGREDIENTS: oats,100.0,g|milk,300.0,ml|sugar,2.0,tbsp|banana,1.0,piece
+========END=======

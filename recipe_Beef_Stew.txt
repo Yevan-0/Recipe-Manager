@@ -1,0 +1,11 @@
+RECIPE :Beef Stew
+===================================
+Category :DINNER
+Time :02:30
+INGREDIENTS:
+-beef: 500.0 g
+-potato: 3.0 piece
+-onion: 2.0 piece
+-salt: 1.0 tbsp
+-water: 500.0 ml
+===================================
